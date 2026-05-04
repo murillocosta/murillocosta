@@ -132,6 +132,6 @@ We focus on making geospatial analysis more **scalable, traceable, reproducible 
 
 ## 📫 Contact
 
-<a href="mailto:murilloalcosta@gmail.com">![](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)</a>
+<a href="mailto:murillo@nimbusinsights.cloud">![](https://img.shields.io/badge/Email-murillo@nimbusinsights.cloud-0B2440?style=for-the-badge&logo=maildotru&logoColor=white)</a>
 <a href="https://www.linkedin.com/in/murillocosta/">![](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)</a>
 <a href="https://nimbusinsights.cloud">![](https://img.shields.io/badge/Website-Nimbus%20Insights-0B2440?style=for-the-badge&logo=googleearth&logoColor=white)</a>
