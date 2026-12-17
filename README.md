@@ -1,137 +1,273 @@
+
+<div align="center">
+
 # Murillo Costa
 
-## Geospatial Developer | Remote Sensing | Google Earth Engine | Spatial Data Systems
+### Geospatial Developer & Earth Observation Specialist
 
-I build geospatial tools that transform satellite imagery, field data, geophysical products and spatial databases into analytical applications for real-world decision-making.
+**Biologist · Co-founder at Nimbus Insights**
 
-I am a biologist and geospatial developer, co-founder of **Nimbus Insights**, working at the intersection of **remote sensing, geoprocessing, environmental intelligence, mineral exploration, spatial databases and data automation**.
+Remote Sensing | Geospatial Engineering | Applied Geoscience
 
-My main focus is developing cloud-based geospatial workflows, Google Earth Engine applications, reproducible Python pipelines, spatial databases and analytical tools for geoscience, environmental monitoring and exploration data systems.
+[![Nimbus Insights](https://img.shields.io/badge/NIMBUS_INSIGHTS-0B2A49?style=for-the-badge&logo=googleearth&logoColor=FFBF00)](https://nimbusinsights.cloud)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0B2A49?style=for-the-badge&logo=linkedin&logoColor=76DFFF)](https://www.linkedin.com/in/murillocosta/)
+[![Email](https://img.shields.io/badge/CONTACT-0B2A49?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:murillo@nimbusinsights.cloud)
 
----
-
-## 🛰️ What I Work With
-
-- Remote sensing and satellite image processing
-- Google Earth Engine analytical applications
-- Environmental monitoring and vegetation change detection
-- Mineral exploration using multispectral, geophysical and spectral data
-- Spectral indices, PCA, classification and anomaly detection
-- Geospatial dashboards and decision-support tools
-- Python-based raster and vector processing workflows
-- Spatial databases, QA/QC routines and data automation
-- Geophysical data visualization and analytical products
-- Open-source geoscience and GIS workflows
+</div>
 
 ---
 
-## 🚀 Nimbus Insights
+## About
 
-At **Nimbus Insights**, we develop geospatial intelligence and operational data solutions for resource-oriented industries.
+I am a geospatial developer with a background in Biological Sciences
+and co-founder of **Nimbus Insights**, working at the intersection of
+Earth observation, applied geoscience, spatial intelligence and
+software engineering.
 
-Our work combines satellite imagery, cloud processing, GIS automation, spatial databases, exploration data systems and analytical applications for technical teams.
+My work focuses on developing computational solutions that integrate
+satellite imagery, geological and geophysical datasets, field
+observations and spatial databases into reproducible analytical
+workflows and interactive applications.
 
-We focus on making geospatial analysis more **scalable, traceable, reproducible and operational**.
+I develop geospatial solutions for mineral exploration, environmental
+monitoring and technical data management, combining scientific
+methods with cloud computing, machine learning, data automation
+and modern web technologies.
 
-<a href="https://nimbusinsights.cloud">![](https://img.shields.io/badge/Nimbus%20Insights-0B2440?style=for-the-badge&logo=googleearth&logoColor=white)</a>
+My experience includes developing technical solutions for
+international clients, with an emphasis on computational efficiency,
+scientific consistency, data quality and operational applicability.
 
----
-
-## 🌎 Applied Domains
-
-- Mineral exploration
-- Environmental monitoring
-- Vegetation suppression and change detection
-- Geological and geophysical data analysis
-- Exploration database organization
-- QA/QC automation for technical datasets
-- Agricultural and territorial analysis
-- Cloud-based geospatial applications
-
----
-
-## 👨‍💻 Core Stack
-
-![Google Earth Engine](https://img.shields.io/badge/Google%20Earth%20Engine-34A853?style=for-the-badge&logo=googleearth&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+I am particularly interested in bridging the gap between scientific
+research, complex spatial datasets and practical decision-making.
 
 ---
 
-## 🛰️ Geospatial & Data Stack
+## Technical Expertise
 
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![GDAL](https://img.shields.io/badge/GDAL-5CAE58?style=for-the-badge&logoColor=white)
-![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=for-the-badge&logoColor=white)
-![Rasterio](https://img.shields.io/badge/Rasterio-8A2BE2?style=for-the-badge&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white)
-![GeoTIFF](https://img.shields.io/badge/GeoTIFF-0B2440?style=for-the-badge&logoColor=white)
-![GeoJSON](https://img.shields.io/badge/GeoJSON-1A73E8?style=for-the-badge&logoColor=white)
+### Earth Observation & Remote Sensing
 
----
+- Multispectral and hyperspectral image processing
+- Spectral signature analysis and mineralogical mapping
+- Multi-sensor data integration and temporal analysis
+- Principal Component Analysis (PCA)
+- Minimum Noise Fraction (MNF) transformation
+- Spectral indices and anomaly detection
+- Optical and SAR-based change detection
+- Environmental monitoring and vegetation dynamics
+- Remote sensing applications for mineral exploration
 
-## 🧰 Development Tools
+### Applied Geoscience & Geophysics
 
-![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+- Magnetic and gamma-ray spectrometric data processing
+- Geophysical derivatives, filters and transformations
+- Geological, geophysical and spectral data integration
+- Mineral prospectivity analysis
+- Machine learning applied to mineral exploration
+- Spatial anomaly detection and target generation
+- Geophysical raster processing and visualization
+- Multidisciplinary geoscience data integration
 
----
+### Terrain Analysis & 3D Visualization
 
-## 🧪 Methods and Workflows
+- Digital Terrain Model (DTM) processing
+- Digital Surface Model (DSM) integration
+- Elevation data processing and terrain reconstruction
+- Three-dimensional terrain modeling
+- Integration of geological and geophysical layers in 3D environments
+- Interactive web-based 3D geospatial applications
+- Terrain visualization and rendering optimization
 
-- Multispectral image processing
-- Sentinel-1 and Sentinel-2 analysis
-- Landsat and ASTER workflows
-- WorldView-3 spectral analysis
-- PCA and dimensionality reduction
-- Mineral index calculation
-- Radar-based change detection
-- NDVI, NBR and vegetation dynamics
-- Geophysical raster products
-- Raster/vector preprocessing
-- Spatial data cleaning and standardization
-- QA/QC workflows for exploration datasets
-- Interactive map applications and dashboards
+### Geospatial Engineering
 
----
+- Cloud-based geospatial architectures
+- Google Earth Engine application development
+- Reproducible Python processing pipelines
+- Raster and vector data processing
+- Interactive mapping and analytical applications
+- Spatial databases and exploration data systems
+- Geospatial application performance optimization
+- Spatial data publishing and distribution
+- Automated QA/QC and data standardization
 
-## 🌍 Areas of Interest
+### Artificial Intelligence & Data Automation
 
-- Geospatial AI
-- Remote sensing for mineral exploration
-- Environmental monitoring and legal evidence workflows
-- Geological and geophysical data visualization
-- Exploration databases
-- Cloud GIS applications
-- Open-source geoscience tools
-- Automation for technical and spatial datasets
-- Reproducible geospatial pipelines
-
----
-
-## 🌱 About Me
-
-- Biologist and geospatial developer 🧑🏽‍🔬
-- Passionate about animals, plants, fungi and fieldwork 🌱🍄🦎🕷️
-- I enjoy building tools that connect science, territory and decision-making
-- Sometimes analyzing satellite imagery, sometimes losing MMR in Dota 🎮
-- Future farm owner, hopefully 🍅🫑🐮
+- Machine learning for geospatial and geoscience applications
+- Mineral prospectivity modeling
+- Spatial classification and anomaly detection
+- AI-assisted scientific and technical workflows
+- Automated geospatial data processing
+- Multivariate analysis and dimensionality reduction
+- Reproducible analytical pipelines
+- Technical dataset validation and quality control
 
 ---
 
-## 📫 Contact
+## Earth Observation Data
 
-<a href="mailto:murillo@nimbusinsights.cloud">![](https://img.shields.io/badge/Email-murillo@nimbusinsights.cloud-0B2440?style=for-the-badge&logo=maildotru&logoColor=white)</a>
-<a href="https://www.linkedin.com/in/murillocosta/">![](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)</a>
-<a href="https://nimbusinsights.cloud">![](https://img.shields.io/badge/Website-Nimbus%20Insights-0B2440?style=for-the-badge&logo=googleearth&logoColor=white)</a>
+| Sensor / Mission | Primary Applications |
+| :--- | :--- |
+| NASA EMIT | Hyperspectral analysis and mineralogical mapping |
+| ASTER | Mineral exploration and geological mapping |
+| Sentinel-2 | Multispectral analysis and environmental monitoring |
+| Sentinel-1 | SAR analysis and change detection |
+| Landsat | Multitemporal analysis and land surface monitoring |
+| WorldView-3 | High-resolution spectral and mineral exploration applications |
+
+---
+
+## Technology Stack
+
+### Geospatial & Earth Observation
+
+![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-0B2A49?style=flat-square&logo=googleearth&logoColor=FFBF00)
+![QGIS](https://img.shields.io/badge/QGIS-0B2A49?style=flat-square&logo=qgis&logoColor=76DFFF)
+![GDAL](https://img.shields.io/badge/GDAL-0B2A49?style=flat-square&logoColor=76DFFF)
+![Rasterio](https://img.shields.io/badge/Rasterio-0B2A49?style=flat-square)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-0B2A49?style=flat-square)
+![GeoTIFF](https://img.shields.io/badge/GeoTIFF-0B2A49?style=flat-square)
+![GeoJSON](https://img.shields.io/badge/GeoJSON-0B2A49?style=flat-square)
+
+### Scientific Computing & Data Processing
+
+![Python](https://img.shields.io/badge/Python-0B2A49?style=flat-square&logo=python&logoColor=FFBF00)
+![NumPy](https://img.shields.io/badge/NumPy-0B2A49?style=flat-square&logo=numpy&logoColor=76DFFF)
+![Pandas](https://img.shields.io/badge/Pandas-0B2A49?style=flat-square&logo=pandas&logoColor=76DFFF)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0B2A49?style=flat-square)
+![Google Colab](https://img.shields.io/badge/Google_Colab-0B2A49?style=flat-square&logo=googlecolab&logoColor=FFBF00)
+
+### Spatial Databases & Backend
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B2A49?style=flat-square&logo=postgresql&logoColor=76DFFF)
+![PostGIS](https://img.shields.io/badge/PostGIS-0B2A49?style=flat-square&logo=postgresql&logoColor=76DFFF)
+![FastAPI](https://img.shields.io/badge/FastAPI-0B2A49?style=flat-square&logo=fastapi&logoColor=76DFFF)
+![Node.js](https://img.shields.io/badge/Node.js-0B2A49?style=flat-square&logo=nodedotjs&logoColor=76DFFF)
+
+### Software & Application Development
+
+![JavaScript](https://img.shields.io/badge/JavaScript-0B2A49?style=flat-square&logo=javascript&logoColor=FFBF00)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B2A49?style=flat-square&logo=typescript&logoColor=76DFFF)
+![React](https://img.shields.io/badge/React-0B2A49?style=flat-square&logo=react&logoColor=76DFFF)
+![Vite](https://img.shields.io/badge/Vite-0B2A49?style=flat-square&logo=vite&logoColor=76DFFF)
+![HTML5](https://img.shields.io/badge/HTML5-0B2A49?style=flat-square&logo=html5&logoColor=FFBF00)
+![CSS3](https://img.shields.io/badge/CSS3-0B2A49?style=flat-square&logo=css3&logoColor=76DFFF)
+![GitHub](https://img.shields.io/badge/GitHub-0B2A49?style=flat-square&logo=github&logoColor=FFFFFF)
+
+---
+
+## Applied Domains
+
+| Domain | Focus |
+| :--- | :--- |
+| Mineral Exploration | Spectral analysis, mineral prospectivity and target generation |
+| Earth Observation | Multispectral, hyperspectral and radar remote sensing |
+| Applied Geophysics | Magnetic and radiometric data processing and integration |
+| Environmental Intelligence | Vegetation dynamics, land cover and environmental change |
+| Spatial Data Systems | Exploration databases, data governance and automated QA/QC |
+| Geospatial Applications | Interactive analytical platforms and cloud-based GIS |
+| 3D Geospatial Visualization | Terrain modeling and multidisciplinary data visualization |
+| Geospatial AI | Machine learning, spatial prediction and scientific automation |
+
+---
+
+## Nimbus Insights
+
+**Co-founder · Geospatial Technology Development**
+
+[![Nimbus Insights](https://img.shields.io/badge/NIMBUS_INSIGHTS-0B2A49?style=for-the-badge&logo=googleearth&logoColor=FFBF00)](https://nimbusinsights.cloud)
+
+At Nimbus Insights, we develop geospatial intelligence and
+operational data solutions for mineral exploration, environmental
+monitoring and resource-oriented industries.
+
+Our work integrates Earth observation, applied geoscience,
+cloud computing, spatial databases and software development
+to address complex technical challenges.
+
+We develop solutions focused on:
+
+- Remote sensing and mineral exploration
+- Geological, geophysical and spectral data integration
+- Environmental intelligence and monitoring
+- Cloud-based geospatial analytical platforms
+- Exploration data management and QA/QC
+- Scientific automation and machine learning
+- Interactive mapping and 3D visualization
+
+Our approach emphasizes reproducibility, scalability,
+technical transparency and the practical application of
+scientific knowledge.
+
+[Explore Nimbus Insights](https://nimbusinsights.cloud)
+
+---
+
+## Academic Background & Scientific Interests
+
+My background in Biological Sciences provides a foundation
+for understanding natural systems, ecological processes and
+the relationships between organisms and their environments.
+
+Combined with computational geospatial analysis, this
+interdisciplinary perspective shapes my interest in:
+
+- Earth observation and environmental systems
+- Spectroscopy and mineralogical remote sensing
+- Geospatial artificial intelligence
+- Computational geoscience
+- Landscape ecology and spatial dynamics
+- Scientific computing and data visualization
+- Open-source scientific software
+- Reproducible research and analytical workflows
+
+---
+
+## Development Philosophy
+
+I believe that effective scientific software should be:
+
+- **Scientifically grounded** — built on appropriate methods
+  and transparent analytical assumptions.
+- **Reproducible** — designed around consistent and documented
+  processing workflows.
+- **Efficient** — optimized for real-world computational
+  and operational requirements.
+- **Maintainable** — favoring simplicity and clarity over
+  unnecessary complexity.
+- **Practical** — focused on solving meaningful technical
+  and scientific problems.
+
+---
+
+## Beyond Technology
+
+Biologist by training, developer by curiosity.
+
+My interests extend beyond software to biodiversity,
+ecology, fieldwork and the natural world.
+
+I enjoy building tools that help us better understand
+our planet and its complex systems.
+
+Outside work, I enjoy cycling, particularly riding my
+fixed-gear bike, exploring new places and spending
+time outdoors.
+
+Future farm owner, hopefully. 🌱🚲
+
+---
+
+## Contact
+
+<div align="center">
+
+[![Website](https://img.shields.io/badge/Website-Nimbus_Insights-0B2A49?style=for-the-badge&logo=googleearth&logoColor=FFBF00)](https://nimbusinsights.cloud)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Murillo_Costa-0B2A49?style=flat-square&logo=linkedin&logoColor=76DFFF)](https://www.linkedin.com/in/murillocosta/)
+[![Email](https://img.shields.io/badge/Email-murillo@nimbusinsights.cloud-0B2A49?style=flat-square&logo=gmail&logoColor=FFFFFF)](mailto:murillo@nimbusinsights.cloud)
+
+---
+
+*At the intersection of science, spatial data and technology.*
+
+</div>
